@@ -1,0 +1,46 @@
+name: "Report a bug · Сообщить об ошибке"
+description: "Report an unexpected result in Codex Monitor · Сообщите, что работает иначе"
+title: "[Bug] "
+body:
+  - type: input
+    id: version
+    attributes:
+      label: "Codex Monitor version · Версия Codex Monitor"
+      description: "Use the number shown in settings or the node window. · Укажите номер из настроек или окна ноды."
+    validations:
+      required: true
+  - type: dropdown
+    id: role
+    attributes:
+      label: "Role · Роль"
+      options:
+        - "Widget · Виджет"
+        - "Node · Нода"
+        - "Widget and node · Виджет и нода"
+        - "Other or unsure · Другое или не знаю"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: "Steps to reproduce · Шаги воспроизведения"
+      description: "Include the chat client and where it runs when relevant. · Укажите клиент и где он запущен, если это влияет на сбой."
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: "Expected result · Ожидаемый результат"
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: "Actual result · Фактический результат"
+    validations:
+      required: true
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: "Anonymized report or screenshot · Обезличенный отчёт или скриншот"
+      description: "Open Nodes and integrations → Diagnostics → Save report. Review reports and screenshots for private data before attaching them. · Откройте «Ноды и интеграции» → «Диагностика» → «Сохранить отчёт». Проверьте отчёты и скриншоты на наличие личных данных перед отправкой."
